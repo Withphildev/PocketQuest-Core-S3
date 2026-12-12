@@ -1,0 +1,7 @@
+# Third-party and asset notices
+
+PocketQuest original source and documentation use the repository's MIT license. The browser engine, prepared artwork, and original *The Gentle Glade* recording are from [PocketQuest Mini v1.0.0](https://github.com/Withphildev/PocketQuestMini-S3/tree/v1.0.0), commit `a68893d91e64a319d52855a9939bab5ea9e26fe0`. The original recording is embedded unchanged. See the [Mini asset and dependency notices](https://github.com/Withphildev/PocketQuestMini-S3/blob/v1.0.0/THIRD_PARTY_NOTICES.md).
+
+- Core S3 SDK v0.2.0 is included under its [MIT license](lib/CoreS3SDK/LICENSE). The library metadata omits its upstream repository field so the game can build by itself.
+- [M5Unified 0.2.25](https://github.com/m5stack/M5Unified/tree/0.2.25) and [M5GFX 0.2.32](https://github.com/m5stack/M5GFX/tree/0.2.32) are fetched by PlatformIO. See [M5Unified's MIT license](licenses/M5Unified-MIT.txt) and [M5GFX's MIT license](licenses/M5GFX-MIT.txt).
+- [Arduino-ESP32 3.3.9](https://github.com/espressif/arduino-esp32/tree/3.3.9) uses LGPL-2.1-or-later and includes components under their own licenses. See the [framework license](licenses/Arduino-ESP32-LICENSE.md). The pinned [pioarduino 55.03.39 platform](https://github.com/pioarduino/platform-espressif32/tree/55.03.39) supplies the framework and ESP-IDF components. See the [Apache 2.0 text](licenses/ESP-IDF-Apache-2.0.txt) and upstream component notices. The upstream framework source and the build instructions in this repository allow rebuilding against a modified framework.

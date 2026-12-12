@@ -1,0 +1,8 @@
+.pio/
+platformio.local.ini
+.DS_Store
+__pycache__/
+*.py[cod]
+*.bin
+*.elf
+*.map

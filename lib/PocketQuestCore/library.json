@@ -1,0 +1,7 @@
+{
+  "name": "PocketQuestCore",
+  "version": "1.0.0",
+  "build": {"flags": "-std=gnu++17"},
+  "frameworks": "*",
+  "platforms": "*"
+}
